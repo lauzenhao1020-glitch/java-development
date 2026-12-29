@@ -1,0 +1,29 @@
+tips for exam
+q1 - 25m
+a- explain java keyword, try, catch, finally
+b- code will be given with error exception (will have error exception error, and arrayindexoutofboundsexception)
+- trace the output
+- explain about finally block in the code
+- if a statement is removed, which exception will be triggered
+- explanation related to arrayindexoutofoundexception
+C- differentiate between throw and throws keyword with example for each
+
+q2- 25m
+file chapter 
+A - 10 question - answer TRUE or FALSE - EACH 2M
+B- PROGRAM - TRACE OUTPUT - 5M
+
+Q3- 25M
+a- abstract superclass, and 2 subclass
+b- private instances
+parameterized constructor 
+the subclass must use super keyword 
+c- getter and setter
+d- abstract method , overide the method in the subclass 
+
+Q4
+A- interface for an abstract method
+b- create abstract superclass , parameterized constructor , and abstract method
+c- two subclasses
+d- writejava statements using the superclass reference 
+demonstrate polymorphism
